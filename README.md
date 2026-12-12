@@ -13,4 +13,4 @@ Filmmaker and VFX artist in Vancouver. 25+ years in film VFX (DNEG, MPC): VFX Ar
 
 Available for AI production consulting, pipeline builds and workshops.
 
-[kevinfriel.com](https://www.kevinfriel.com) · [LinkedIn](https://www.linkedin.com/in/mrpixelwizard/) · [YouTube](https://www.youtube.com/@mepixelwizard) · [IMDb](https://www.imdb.com/name/nm4805550/)
+[kevinfriel.com](https://www.kevinfriel.com) · [LinkedIn](https://www.linkedin.com/in/mrpixelwizard/) · [YouTube](https://www.youtube.com/@MrPixelWizard) · [IMDb](https://www.imdb.com/name/nm4805550/)
