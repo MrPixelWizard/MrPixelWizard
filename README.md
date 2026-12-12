@@ -1,6 +1,6 @@
 ### Hi, I'm Kevin Friel
 
-Filmmaker and VFX artist in Vancouver. 25+ years in film VFX (DNEG, MPC), including artist and technical logistics and management on *Dune: Part One*. These days I build AI-native production pipelines: local ComfyUI stacks, agentic tools and the QC that makes AI footage hold up on a big screen.
+Filmmaker and VFX artist in Vancouver. 25+ years in film VFX (DNEG, MPC), including artist and technical logistics and management on *Dune: Part One*, and virtual production editorial workflow design and management at BRON Digital (Unreal Engine animated series). These days I build AI-native production pipelines: local ComfyUI stacks, agentic tools and the QC that makes AI footage hold up on a big screen.
 
 **What you'll find here**
 - [**ai-video-temporal-qc**](https://github.com/MrPixelWizard/ai-video-temporal-qc): find and rebuild the held frames that make AI video stutter, while respecting intended animation timing. ComfyUI + RIFE 4.25, MIT.
